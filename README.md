@@ -5,8 +5,6 @@
 
 - 🌱 I’m currently working on **Semicon Software Development** and **Customized Software/Webapp for SME**
 
-- 💬 Ask me about **ML & AI**
-
 - 📫 How to reach me **chiyuan.hew@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
